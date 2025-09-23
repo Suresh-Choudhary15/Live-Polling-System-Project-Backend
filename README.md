@@ -28,7 +28,7 @@ Make sure you have the following installed:
 
    ```bash
    git clone https://github.com/Suresh-Choudhary15/Live-Polling-System-Project-Backend.git
-   cd intervue-poll-backend
+   cd Polling-backend
    ```
 
 2. Install dependencies:
